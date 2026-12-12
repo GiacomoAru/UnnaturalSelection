@@ -3,7 +3,7 @@
 // player's resources.gpak at runtime; nothing from the game is copied or shipped. See ATTRIBUTION.md.
 // gpak.h -- read files out of the user's own resources.gpak.
 //
-// Format (mgmp CLAUDE.md, GPak::LoadIndex): u32 count, then per entry
+// Format (as read by GPak::LoadIndex): u32 count, then per entry
 // { u16 name_len, char name[name_len], u32 size }; payloads follow the whole
 // index back to back. Nothing from the archive is ever written or shipped.
 #pragma once

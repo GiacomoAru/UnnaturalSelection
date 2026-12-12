@@ -59,7 +59,7 @@ powershell -ExecutionPolicy Bypass -File scripts\package.ps1           # release
 powershell -ExecutionPolicy Bypass -File scripts\build.ps1             # development build (simulator, test suite) -> outputs\dev\
 ```
 
-Design and roadmap: [docs/DESIGN.md](docs/DESIGN.md), [docs/PLAN.md](docs/PLAN.md).
+Design: [docs/DESIGN.md](docs/DESIGN.md).
 
 ## Credits
 
